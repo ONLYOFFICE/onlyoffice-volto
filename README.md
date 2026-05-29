@@ -1,4 +1,4 @@
-﻿# ONLYOFFICE add-on for Volto
+# ONLYOFFICE add-on for Volto
 
 Welcome to the ONLYOFFICE add-on for Volto! This integration allows you to seamlessly edit, create, and convert files within your Volto environment using ONLYOFFICE Docs.
 
@@ -118,11 +118,11 @@ You can also connect to the public test server of ONLYOFFICE Docs for one month 
 
 ## Installing ONLYOFFICE Docs
 
-To be able to work with office files within Volto/Plone, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/office-suite.aspx). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Cloud which doesn't require downloading and installation.
+To be able to work with office files within Volto/Plone, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/docs). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Cloud which doesn't require downloading and installation.
 
 **Self-hosted editors**
 
-You can install [free Community version](https://www.onlyoffice.com/download-community.aspx#docs-community) of ONLYOFFICE Docs or scalable [Enterprise Edition](https://www.onlyoffice.com/download.aspx#docs-enterprise).
+You can install [free Community version](https://www.onlyoffice.com/download-community#docs-community) of ONLYOFFICE Docs or scalable [Enterprise Edition](https://www.onlyoffice.com/download#docs-enterprise).
 
 To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx) for Debian, Ubuntu, or derivatives.
 
@@ -130,8 +130,10 @@ To install Enterprise Edition, follow the instructions [here](https://helpcenter
 
 **ONLYOFFICE Docs Cloud**
 
-To get ONLYOFFICE Docs Cloud, get started [here](https://www.onlyoffice.com/docs-registration.aspx).
+To get ONLYOFFICE Docs Cloud, get started [here](https://www.onlyoffice.com/docs-registration).
 
-## Need help? Feedback & Support 💡
+## Feedback & Support 💡
 
-In case of technical problems, the best way to get help is to submit your issues [here](https://github.com/ONLYOFFICE/onlyoffice-volto/issues). Alternatively, you can contact ONLYOFFICE team via [community.onlyoffice.com](https://community.onlyoffice.com) or [feedback.onlyoffice.com](https://feedback.onlyoffice.com/forums/966080-your-voice-matters).
+* **🐞 Found a bug?** Please report it by creating an [issue](https://github.com/ONLYOFFICE/onlyoffice-volto/issues).
+* **❓ Have a question or feedback?** Ask our community and developers on the [ONLYOFFICE Forum](https://community.onlyoffice.com).
+* **👨‍💻 Need help for developers?** Check our [API documentation](https://api.onlyoffice.com).

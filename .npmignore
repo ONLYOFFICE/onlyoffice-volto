@@ -2,3 +2,8 @@
 .husky
 build
 node_modules
+.claude
+scripts
+CLAUDE.md
+HANDOVER.md
+*.test.js

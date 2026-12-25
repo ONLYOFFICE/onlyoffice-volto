@@ -6,7 +6,40 @@ Volto is a modern interface for Plone. Learn more about Volto [here](https://plo
 
 ## Add-on installation 📥
 
-### Option 1: Generating a new add-on
+### Option 1: Installing from npm
+
+If you already have a Volto project, you can install the add-on from the [npm registry](https://www.npmjs.com/package/@onlyoffice/volto). In this case, you do not need to copy the add-on into the `packages` directory.
+
+**Step 1: Install the package**
+
+Run the following command in the root directory of your Volto project:
+
+```
+pnpm add @onlyoffice/volto
+```
+
+If your project is a pnpm workspace and pnpm returns the `ERR_PNPM_ADDING_TO_ROOT` error, add the `-w` flag: `pnpm add -w @onlyoffice/volto`.
+
+**Step 2: Enable the add-on**
+
+Add `@onlyoffice/volto` to the list of add-ons in the **volto.config.js** file in the root directory of your project. If the list already contains other add-ons, keep them:
+
+```
+module.exports = {
+  addons: ['@onlyoffice/volto'],
+};
+```
+
+**Step 3: Install and start the add-on**
+
+Run the following commands in the root directory of your Volto project:
+
+```
+make install
+make start
+```
+
+### Option 2: Generating a new add-on
 
 **Step 1: Add dependencies**
 
@@ -44,7 +77,8 @@ In the `home\volto` directory, run the following commands one by one:
 make install
 make start
 ```
-### Option 2: Adding an add-on to an existing project
+
+### Option 3: Adding an add-on to an existing project manually
 
 **Step 1: Install Volto**
 
@@ -118,19 +152,19 @@ You can also connect to the public test server of ONLYOFFICE Docs for one month 
 
 ## Installing ONLYOFFICE Docs
 
-To be able to work with office files within Volto/Plone, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/docs). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Cloud which doesn't require downloading and installation.
+To be able to work with office files within Volto/Plone, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/docs). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Connect which doesn't require downloading and installation.
 
 **Self-hosted editors**
 
 You can install [free Community version](https://www.onlyoffice.com/download-community#docs-community) of ONLYOFFICE Docs or scalable [Enterprise Edition](https://www.onlyoffice.com/download#docs-enterprise).
 
-To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx) for Debian, Ubuntu, or derivatives.
+To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu) for Debian, Ubuntu, or derivatives.
 
 To install Enterprise Edition, follow the instructions [here](https://helpcenter.onlyoffice.com/docs/installation/enterprise).
 
-**ONLYOFFICE Docs Cloud**
+**ONLYOFFICE Docs Connect**
 
-To get ONLYOFFICE Docs Cloud, get started [here](https://www.onlyoffice.com/docs-registration).
+To get ONLYOFFICE Docs Connect, [create an ONLYOFFICE cloud account](https://www.onlyoffice.com/signup) or sign in to your existing one, go to **Developer Tools -> Docs Connect**, and start the free 30-day trial. The address and secret key of your instance are available there.
 
 ## Feedback & Support 💡
 
